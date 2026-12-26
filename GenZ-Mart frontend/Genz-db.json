@@ -1,0 +1,779 @@
+{
+  "brands": [
+    {
+      "id": "1",
+      "brandname": "Samsung"
+    },
+    {
+      "id": "2",
+      "brandname": "Apple"
+    },
+    {
+      "id": "3",
+      "brandname": "Nike"
+    },
+    {
+      "id": "4",
+      "brandname": "Adidas"
+    },
+    {
+      "id": "5",
+      "brandname": "Sony"
+    },
+    {
+      "id": "6",
+      "brandname": "Puma"
+    },
+    {
+      "id": "7",
+      "brandname": "HP"
+    },
+    {
+      "id": "8",
+      "brandname": "Dell"
+    },
+    {
+      "id": "9",
+      "brandname": "OnePlus"
+    },
+    {
+      "id": "10",
+      "brandname": "boAt"
+    },
+    {
+      "id": "11",
+      "brandname": "Levi's"
+    },
+    {
+      "id": "12",
+      "brandname": "LG"
+    },
+    {
+      "id": "13",
+      "brandname": "Canon"
+    },
+    {
+      "id": "14",
+      "brandname": "Zara"
+    },
+    {
+      "id": "15",
+      "brandname": "ASUS"
+    }
+  ],
+  "category": [
+    {
+      "id": "1",
+      "categoryname": "Electronics"
+    },
+    {
+      "id": "2",
+      "categoryname": "Clothing"
+    },
+    {
+      "id": "3",
+      "categoryname": "Footwear"
+    },
+    {
+      "id": "4",
+      "categoryname": "Accessories"
+    },
+    {
+      "id": "5",
+      "categoryname": "Home Appliances"
+    },
+    {
+      "id": "6",
+      "categoryname": "Laptops"
+    },
+    {
+      "id": "7",
+      "categoryname": "Gaming"
+    },
+    {
+      "id": "8",
+      "categoryname": "Beauty & Personal Care"
+    },
+    {
+      "id": "9",
+      "categoryname": "Watches"
+    },
+    {
+      "id": "10",
+      "categoryname": "Bags & Luggage"
+    },
+    {
+      "id": "11",
+      "categoryname": "Books"
+    },
+    {
+      "id": "12",
+      "categoryname": "Furniture"
+    },
+    {
+      "id": "13",
+      "categoryname": "Cameras"
+    },
+    {
+      "id": "14",
+      "categoryname": "Sports & Fitness"
+    },
+    {
+      "id": "15",
+      "categoryname": "Kitchen Appliances"
+    }
+  ],
+  "products": [
+    {
+      "id": "101",
+      "productname": "Samsung Galaxy S25",
+      "price": 79999,
+      "brandid": 1,
+      "categoryid": 1,
+      "rating": 4.5,
+      "image": "https://a.storyblok.com/f/113473/1000x1000/0a5364a264/samsung_galaxy_s25u_black.png",
+      "isTrending": true
+    },
+    {
+      "id": "102",
+      "productname": "iPhone 16",
+      "price": 69999,
+      "brandid": 2,
+      "categoryid": 1,
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=600&q=80",
+      "isTrending": true
+    },
+    {
+      "id": "103",
+      "productname": "Nike Air Max",
+      "price": 8999,
+      "brandid": 3,
+      "categoryid": 3,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80",
+      "isTrending": false
+    },
+    {
+      "id": "104",
+      "productname": "Adidas Sports T-Shirt",
+      "price": 1999,
+      "brandid": 4,
+      "categoryid": 2,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/736x/ea/d0/23/ead0236697b259341dc8c9996ebdbd89.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "105",
+      "productname": "Sony Wireless Headphones",
+      "price": 12999,
+      "brandid": 5,
+      "categoryid": 1,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/ad/6d/a1/ad6da16e838ee8d95bc2f6770549ef1e.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "106",
+      "productname": "Samsung Smart TV",
+      "price": 45999,
+      "brandid": 1,
+      "categoryid": 5,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/ad/f3/ec/adf3ec77e0502267461de922c1a79337.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "107",
+      "productname": "Apple AirPods",
+      "price": 14999,
+      "brandid": 2,
+      "categoryid": 4,
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=crop&w=600&q=80",
+      "isTrending": true
+    },
+    {
+      "id": "108",
+      "productname": "Nike Running Shoes",
+      "price": 6499,
+      "brandid": 3,
+      "categoryid": 3,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/fe/64/79/fe64798e4a24670fa169fd49aa45f7a3.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "109",
+      "productname": "Adidas Hoodie",
+      "price": 3499,
+      "brandid": 4,
+      "categoryid": 2,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/2c/f4/50/2cf450c0de2eddd455c8855fa1e521b4.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "110",
+      "productname": "Sony Bluetooth Speaker",
+      "price": 4999,
+      "brandid": 5,
+      "categoryid": 4,
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=600&q=80",
+      "isTrending": false
+    },
+    {
+      "id": "111",
+      "productname": "Puma Running T-Shirt",
+      "price": 1499,
+      "brandid": 6,
+      "categoryid": 2,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/4c/c0/30/4cc0303c88ac48002f05d0ef4bda4833.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "112",
+      "productname": "HP Pavilion Laptop",
+      "price": 62999,
+      "brandid": 7,
+      "categoryid": 6,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/67/f5/47/67f547dbb7ccafd339a585d0b60ae97d.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "113",
+      "productname": "Dell Inspiron Laptop",
+      "price": 57999,
+      "brandid": 8,
+      "categoryid": 6,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/8c/be/e9/8cbee99f62c0a373ec64a15a176c0802.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "114",
+      "productname": "OnePlus Nord Smartphone",
+      "price": 24999,
+      "brandid": 9,
+      "categoryid": 1,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/80/c3/d5/80c3d5ff7ef263d7ff0bccdcafa328fa.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "115",
+      "productname": "boAt Airdopes Earbuds",
+      "price": 1999,
+      "brandid": 10,
+      "categoryid": 4,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/1200x/ef/68/89/ef68896d30d6da6ec29f46b247421bfe.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "116",
+      "productname": "Levi's Denim Jeans",
+      "price": 2999,
+      "brandid": 11,
+      "categoryid": 2,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/92/01/c0/9201c07d09e6fe4897d9b26397f7e392.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "117",
+      "productname": "LG Smart Refrigerator",
+      "price": 38999,
+      "brandid": 12,
+      "categoryid": 5,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/0d/ba/0d/0dba0d0aa14ca65c080cba79823d3ca7.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "118",
+      "productname": "Canon EOS Entry Camera",
+      "price": 45999,
+      "brandid": 13,
+      "categoryid": 13,
+      "rating": 4.7,
+      "image": "https://i.pinimg.com/1200x/8b/f3/e9/8bf3e9e2c40b80de9e25a36b9547f3dc.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "119",
+      "productname": "Zara Casual Shirt",
+      "price": 2499,
+      "brandid": 14,
+      "categoryid": 2,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/1200x/c8/4b/e2/c84be205c410b6615e90370384581aee.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "120",
+      "productname": "ASUS Gaming Laptop",
+      "price": 84999,
+      "brandid": 15,
+      "categoryid": 7,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/1200x/1f/14/b7/1f14b768daaf13bce5cc162f4e23270d.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "121",
+      "productname": "Puma Sports Shoes",
+      "price": 3999,
+      "brandid": 6,
+      "categoryid": 3,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/1200x/c9/1c/32/c91c32d44873221e41b0e68313ec2d25.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "122",
+      "productname": "HP Wireless Mouse",
+      "price": 899,
+      "brandid": 7,
+      "categoryid": 4,
+      "rating": 4.1,
+      "image": "https://i.pinimg.com/736x/6d/0a/88/6d0a88bd91c22cdd95572324398aa69a.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "123",
+      "productname": "OnePlus Smartwatch",
+      "price": 6999,
+      "brandid": 9,
+      "categoryid": 9,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/0a/08/cf/0a08cf59559e54effc77878cb9d47c69.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "124",
+      "productname": "boAt Smartwatch",
+      "price": 2499,
+      "brandid": 10,
+      "categoryid": 9,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/736x/13/0f/c7/130fc7ec55af532a808479f53ae89417.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "125",
+      "productname": "Canon Compact Camera",
+      "price": 27999,
+      "brandid": 13,
+      "categoryid": 13,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/236x/9b/2e/1b/9b2e1bc76a08c610dd8380dcf2955791.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "126",
+      "productname": "ASUS Gaming Mouse",
+      "price": 1599,
+      "brandid": 15,
+      "categoryid": 7,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/87/30/2e/87302e6886e1f75706e84adb163f1d96.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "127",
+      "productname": "LG Microwave Oven",
+      "price": 10999,
+      "brandid": 12,
+      "categoryid": 15,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/1200x/81/fc/c8/81fcc8cab8cca9d868cff22e229cdb85.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "128",
+      "productname": "Levi's Travel Backpack",
+      "price": 1999,
+      "brandid": 11,
+      "categoryid": 10,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/736x/9d/36/bc/9d36bce2e0aba83c845c82884203c1f0.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "129",
+      "productname": "Zara Everyday Handbag",
+      "price": 3499,
+      "brandid": 14,
+      "categoryid": 10,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/4f/3f/7b/4f3f7b8719f7e8a3f5d94d96958d551a.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "130",
+      "productname": "Puma Fitness Training Kit",
+      "price": 2999,
+      "brandid": 6,
+      "categoryid": 14,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/c7/84/a2/c784a2ffeb8e114ce0b854a119ecc200.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "131",
+      "productname": "Men's Casual Denim Jacket",
+      "price": 2499,
+      "brandid": 14,
+      "categoryid": 2,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/bc/e1/d6/bce1d66b14a6a99b7bb6047186e8ab28.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "132",
+      "productname": "Women's Summer Dress",
+      "price": 1899,
+      "brandid": 14,
+      "categoryid": 2,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/f5/fa/b4/f5fab46afe8ff1ff6ee2bb3b58b11b63.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "133",
+      "productname": "Men's Casual Sneakers",
+      "price": 3299,
+      "brandid": 3,
+      "categoryid": 3,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/2c/e2/5e/2ce25e4333bed405c5eeb5920bbdeca8.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "134",
+      "productname": "Women's Winter Sweater",
+      "price": 2199,
+      "brandid": 4,
+      "categoryid": 2,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/4a/ed/9c/4aed9cca29dfdbcf28512f5de11c45e4.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "135",
+      "productname": "Men's Slim Fit Trousers",
+      "price": 1799,
+      "brandid": 11,
+      "categoryid": 2,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/1200x/50/ab/74/50ab74abcec47865ab9f0c2d546a1228.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "136",
+      "productname": "Women's Handbag",
+      "price": 2799,
+      "brandid": 14,
+      "categoryid": 10,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/cd/e3/84/cde3840bdd64b38eefabf7a18729adb9.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "137",
+      "productname": "Men's Cotton Hoodie",
+      "price": 1599,
+      "brandid": 4,
+      "categoryid": 2,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/d4/10/9c/d4109ca5de505f7f5eadf55ac72b0dd7.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "138",
+      "productname": "Automatic Washing Machine",
+      "price": 28999,
+      "brandid": 12,
+      "categoryid": 5,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/bf/47/e3/bf47e3e61efe0220d3f4ce0737ccc23a.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "139",
+      "productname": "Double Door Refrigerator",
+      "price": 35999,
+      "brandid": 12,
+      "categoryid": 5,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/0d/ba/0d/0dba0d0aa14ca65c080cba79823d3ca7.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "140",
+      "productname": "Digital Air Fryer",
+      "price": 6999,
+      "brandid": 12,
+      "categoryid": 15,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/736x/11/1a/a9/111aa913b688d27f5a652d0c59acb8a5.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "141",
+      "productname": "Stainless Steel Mixer Grinder",
+      "price": 3499,
+      "brandid": 12,
+      "categoryid": 15,
+      "rating": 4.3,
+      "image": "https://i.pinimg.com/736x/df/79/7e/df797e680b094242fc7e58209603a276.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "142",
+      "productname": "Convection Microwave Oven",
+      "price": 12999,
+      "brandid": 12,
+      "categoryid": 15,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/84/6c/5a/846c5ad75dd122bfb7b927f56d9abc3a.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "143",
+      "productname": "Electric Kettle",
+      "price": 1499,
+      "brandid": 5,
+      "categoryid": 15,
+      "rating": 4.2,
+      "image": "https://i.pinimg.com/736x/40/16/5d/40165db76a30b254a19b663c8e8d78a8.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "144",
+      "productname": "Robot Vacuum Cleaner",
+      "price": 15999,
+      "brandid": 12,
+      "categoryid": 5,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/b5/a8/93/b5a893ef36c4609d82e12e0927d32ea8.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "145",
+      "productname": "Split Air Conditioner",
+      "price": 38999,
+      "brandid": 12,
+      "categoryid": 5,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/40/bc/45/40bc4587b584a1175d3f7c6344e738a4.jpg",
+      "isTrending": true
+    },
+    {
+      "id": "146",
+      "productname": "Mirrorless Digital Camera",
+      "price": 74999,
+      "brandid": 13,
+      "categoryid": 13,
+      "rating": 4.8,
+      "image": "https://i.pinimg.com/736x/f3/1f/2e/f31f2e75c02b9a7500236dde549c3bce.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "147",
+      "productname": "Compact Digital Camera",
+      "price": 24999,
+      "brandid": 13,
+      "categoryid": 13,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/7e/88/6e/7e886e4c387c7090bdacf5fd9b4cf5a3.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "148",
+      "productname": "4K Action Camera",
+      "price": 18999,
+      "brandid": 13,
+      "categoryid": 13,
+      "rating": 4.4,
+      "image": "https://i.pinimg.com/736x/ec/ed/a5/eceda55c49197b3ea72ad94e409ed4df.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "149",
+      "productname": "27-inch Gaming Monitor",
+      "price": 18999,
+      "brandid": 15,
+      "categoryid": 7,
+      "rating": 4.5,
+      "image": "https://i.pinimg.com/1200x/1a/08/0e/1a080e7261ccb49ea4c3d2dd94d9a5ea.jpg",
+      "isTrending": false
+    },
+    {
+      "id": "150",
+      "productname": "Mechanical Gaming Keyboard",
+      "price": 3499,
+      "brandid": 15,
+      "categoryid": 7,
+      "rating": 4.6,
+      "image": "https://i.pinimg.com/736x/9f/7b/50/9f7b5021b7e5d89e96e186e068ebb2a2.jpg",
+      "isTrending": false
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "fullname": "Seetha Pavan kalyan ",
+      "email": "kalyanseetha007@gmail.com",
+      "dateOfBirth": "2002-01-23",
+      "gender": "male",
+      "country": "India",
+      "password": "Kalyan@2306",
+      "confirmPassword": "Kalyan@2306",
+      "receiveNewsLetters": true,
+      "role": "user"
+    },
+    {
+      "id": "2",
+      "fullname": "Seetha Jagadeesh",
+      "email": "kalyanseetha007@gmail.com",
+      "dateOfBirth": "2007-02-11",
+      "gender": "male",
+      "country": "India",
+      "password": "Jagadeesh@921",
+      "confirmPassword": "Jagadeesh@921",
+      "receiveNewsLetters": true,
+      "role": "user"
+    },
+    {
+      "fullname": "Vani Sri",
+      "email": "vanisurada9@gmail.com",
+      "dateOfBirth": "2005-06-06",
+      "gender": "female",
+      "country": "India",
+      "password": "Potti@2306",
+      "confirmPassword": "Potti@2306",
+      "receiveNewsLetters": true,
+      "id": "5",
+      "role": "admin"
+    },
+    {
+      "fullname": "Apparao",
+      "email": "apparao@gmail.com",
+      "dateOfBirth": "1971-01-23",
+      "gender": "male",
+      "country": "India",
+      "password": "Apparao@123",
+      "confirmPassword": "Apparao@123",
+      "receiveNewsLetters": true,
+      "id": "6",
+      "role": "admin"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1001",
+      "userId": 1,
+      "productId": 103,
+      "quantity": 2,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "1002",
+      "userId": 1,
+      "productId": 107,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "1003",
+      "productId": 105,
+      "quantity": 1,
+      "isPaymentCompleted": true,
+      "userId": 2
+    },
+    {
+      "id": "1004",
+      "userId": 2,
+      "productId": 104,
+      "quantity": 3,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "1005",
+      "productId": 102,
+      "quantity": 1,
+      "isPaymentCompleted": true,
+      "userId": 2
+    },
+    {
+      "id": "1006",
+      "productId": 108,
+      "quantity": 1,
+      "isPaymentCompleted": true,
+      "userId": 3
+    },
+    {
+      "id": "1007",
+      "productId": 110,
+      "quantity": 2,
+      "isPaymentCompleted": false,
+      "userId": 3
+    },
+    {
+      "id": "4FiPo8U9dBg",
+      "userId": 1,
+      "productId": 114,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "wzOh6PPPuHc",
+      "userId": 1,
+      "productId": 102,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "KJ80BDZpCoU",
+      "userId": 1,
+      "productId": 101,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "id": "W7DKegjypxY",
+      "userId": 1,
+      "productId": 102,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "userId": 1,
+      "productId": 103,
+      "quantity": 1,
+      "isPaymentCompleted": false,
+      "id": "IXGfhZyJZZI"
+    },
+    {
+      "id": "7ObLelbE1ng",
+      "userId": 1,
+      "productId": 102,
+      "quantity": 1,
+      "isPaymentCompleted": true
+    },
+    {
+      "userId": 1,
+      "productId": 103,
+      "quantity": 1,
+      "isPaymentCompleted": false,
+      "id": "uqp1RARsAac"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

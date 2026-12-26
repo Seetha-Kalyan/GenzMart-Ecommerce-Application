@@ -1,0 +1,162 @@
+body {
+  min-height: 100vh;
+  /*background: linear-gradient(135deg, #4456e0, #118581, #fff, #d1af27);*/
+  background-color: rgb(221, 221, 221);
+  font-family: "Times New Roman", Times, serif;
+}
+
+.card-shadow {
+  padding: 32px;
+  margin-top: 150px;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 8px 24px rgba(102, 253, 75, 0.35);
+}
+
+.log-btn {
+  width: 80px;
+  padding: 10px 20px;
+  margin-top: 8px;
+  background-color: rgb(87, 203, 164);
+  border: 2px solid rgb(248, 198, 33);
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+.log-btn:hover .btn-hover:hover {
+  border: 2px solid rgb(46, 214, 192);
+  background-color: rgb(231, 149, 26);
+  transform: scale(1.1);
+}
+
+.navbar {
+  background-color: #0e1036e5;
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin-top: 1px;
+}
+
+.home-shop-button {
+  position: absolute;
+  z-index: 2;
+  bottom: 2rem;
+  left: 44%;
+  width: 180px;
+  height: max-content;
+  border-radius: 15px;
+}
+
+/* Banner container */
+#carouselExampleDark {
+  width: 100%;
+  max-width: 1500px;
+  margin: 10px auto;
+}
+
+/* Banner images */
+#carouselExampleDark .carousel-item img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+#carouselExampleDark .carousel-control-prev,
+#carouselExampleDark .carousel-control-next {
+  width: 8%;
+  opacity: 1;
+}
+
+/* Make arrow icons visible */
+#carouselExampleDark .carousel-control-prev-icon,
+#carouselExampleDark .carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 50%;
+  padding: 20px;
+  background-size: 50% 50%;
+}
+
+/* Indicators below Shop Now */
+#carouselExampleDark .carousel-indicators {
+  margin-bottom: 12px;
+}
+
+#carouselExampleDark .carousel-indicators button {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 0;
+  background-color: aliceblue;
+}
+
+/* Mobile banner */
+@media (max-width: 768px) {
+  #carouselExampleDark .banner-image {
+    height: 200px;
+    border-radius: 12px;
+  }
+
+  #carouselExampleDark .home-shop-button {
+    bottom: 38px;
+    font-size: 12px;
+    padding: 5px 12px;
+  }
+
+  #carouselExampleDark .carousel-indicators {
+    margin-bottom: 5px;
+  }
+
+  #carouselExampleDark .carousel-control-prev,
+  #carouselExampleDark .carousel-control-next {
+    width: 12%;
+  }
+}
+
+/* Store Animation CSS*/
+
+.store-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.store-bag {
+  font-size: 24px;
+  color: #6c63ff;
+  animation: bagBounce 1.5s ease-in-out infinite;
+}
+
+@keyframes bagBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .store-bag {
+    animation: none;
+  }
+}
+
+.site-footer {
+  background-color: #0e1036;
+  margin-top: 3rem;
+}
+
+.footer-link {
+  display: inline-block;
+  padding: 0.2rem 0;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+  color: #fff;
+  text-decoration: underline;
+}
