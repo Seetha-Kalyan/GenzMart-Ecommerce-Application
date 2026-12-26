@@ -10,7 +10,7 @@ const formatPrice = (amount) =>
     maximumFractionDigits: 2,
   });
 const Payment = () => {
-  const { cartItems } = useCart();
+  const { cartItems , clearCart } = useCart();
   const { state } = useLocation();
   const navigate = useNavigate();
 
@@ -55,7 +55,8 @@ const Payment = () => {
 
     try {
       await api.post("/placeOrder", orderRequest, { withCredentials: true });
-      setPaymentComplete(true);
+       clearCart();
+      setPaymentComplete(true); 
     } catch (error) {
       console.error("Unable to place order:", error);
       setPaymentError("Unable to place the order. Please try again.");
