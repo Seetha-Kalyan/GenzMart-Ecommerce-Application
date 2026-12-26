@@ -19,6 +19,9 @@ const CartProvider = ({ children }) => {
       return currentItems.filter((item) => item.id !== product.id);
     });
   };
+   const clearCart = () => {
+    setCartItems([]);
+  };
 
   const onQuantityIncrease = (productId) => {
     setCartItems((currentItems) => {
@@ -58,6 +61,7 @@ const CartProvider = ({ children }) => {
         removeFromCart,
         onQuantityIncrease,
         onQuantityDecrease,
+        clearCart
       }}
     >
       {children}
